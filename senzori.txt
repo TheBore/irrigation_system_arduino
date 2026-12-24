@@ -1,0 +1,27 @@
+* Систем за наводнување:
+https://www.elecrow.com/g12-water-flow-sensor-p-790.html
+https://www.elecrow.com/g34-water-flow-sensor-p-791.html
+https://www.elecrow.com/soil-moisture-sensor-p-509.html
+https://www.elecrow.com/soil-moisture-sensor-module-p-499.html
+https://www.elecrow.com/ts-300b-turbidity-sensor-water-turbidity-module-turbidity-detection-module.html
+https://www.elecrow.com/hr202-humidity-sensor-module.html
+https://www.elecrow.com/photoresistance-sensor-module-p-598.html x3
+https://www.elecrow.com/bmp180-barometer-pressuretemperaturealtitude-sensor-p-1088.html
+https://www.elecrow.com/crowtail-one-wire-waterproof-temperature-sensor-p-1508.html
+
+* Magic Mirror:
+https://www.elecrow.com/water-proof-integrated-ultrasonic-ranging-module-jsnb02-p-1202.html
+     или
+     https://www.elecrow.com/active-infrared-sensor-detector-motion-human-body-sensor-intelligent-induction-switch-proximity-sensor.html
+https://www.elecrow.com/hcsr04-ultrasonic-ranging-sensor-p-316.html
+https://www.elecrow.com/pir-motion-sensor-module-p-315.html
+https://www.elecrow.com/pulse-sensor-p-1237.html
+https://www.sparkfun.com/products/15219 (ова е поскапо, може и сам да го нарачам) (не најдов wireless како што ми побара Петре)
+https://www.sparkfun.com/products/9570 (wireless за температура барем)
+
+* ВМС:
+Може системот на наводнување исто
+
+* Забелешки:
+од било кој сензор ако има некаде поевтин или подобар може и тој, не мора истите
+elecrow се поевтини од sparkfun
